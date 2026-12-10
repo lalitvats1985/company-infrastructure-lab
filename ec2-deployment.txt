@@ -1,0 +1,10 @@
+AWS EC2 Infrastructure
+
+Instance Name: Production-Web-Server
+Instance Type: t3.medium
+Operating System: Ubuntu
+Environment: Production
+
+Monitoring: CloudWatch
+Backup: Enabled
+Security: Security Group Restricted
